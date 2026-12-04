@@ -1,0 +1,7 @@
+[project]
+name = "supplier-invoice-match-workbench"
+description = "Small wholesaler receiving and invoice matching"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
